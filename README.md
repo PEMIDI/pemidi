@@ -1,97 +1,45 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=0891B2&center=true&vCenter=true&width=500&lines=Hey%2C+I'm+PEMIDI!;As+a+Software+Engineer;" alt="Typing SVG" />
-</div>
 
+<img src="./assets/header.svg" width="100%" alt="PEMIDI — Software Engineer. Backend, distributed systems, realtime & IoT." />
 
+<a href="https://www.linkedin.com/in/Pemidi" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=data:image%2Fsvg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0iIzIyRDNFRSI%2BPGNpcmNsZSBjeD0iNSIgY3k9IjUiIHI9IjIuNCIvPjxyZWN0IHg9IjMiIHk9IjkiIHdpZHRoPSI0IiBoZWlnaHQ9IjEyIiByeD0iLjYiLz48cGF0aCBkPSJNMTAgOWgzLjh2MS44Yy42LTEuMSAyLTIuMSA0LTIuMSA0IDAgNC43IDIuNiA0LjcgNlYyMWgtNHYtNS42YzAtMS40IDAtMy4xLTEuOS0zLjFzLTIuMiAxLjUtMi4yIDNWMjFIMTBaIi8%2BPC9nPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>&nbsp;<a href="https://stackoverflow.com/users/7143097" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Stack_Overflow-18181B?style=for-the-badge&logo=stackoverflow&logoColor=F59E0B" alt="Stack Overflow" /></a>&nbsp;<a href="https://pemidi.hashnode.dev" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Hashnode-18181B?style=for-the-badge&logo=hashnode&logoColor=22D3EE" alt="Hashnode blog" /></a>&nbsp;<a href="https://www.goodreads.com/user/show/63726559-pemidi" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Goodreads-18181B?style=for-the-badge&logo=goodreads&logoColor=F59E0B" alt="Goodreads" /></a>
 
+<br /><br />
 
+<img src="./assets/about.svg" width="100%" alt="about.yaml — PEMIDI, Software Engineer: backend & distributed systems. Speaks Python and Go. Superpowers: turning flaky systems into calm ones, code reviews that teach, unit tests first, network-level troubleshooting." />
 
+<br /><br />
 
-
-
-
----
-
-### 🚀 Skills & Technologies
-
-<div align="center">  
-  
-  <!-- Programming Languages -->
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![Golang](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-  
-  <!-- Frameworks -->
-  ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-  ![DRF](https://img.shields.io/badge/DRF-FF1709?style=for-the-badge&logo=django&logoColor=white) <!-- Updated to DRF with Django logo -->
-  ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-  ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-  <!-- Databases -->
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-  ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-  ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-
-  <!-- Tools and Concepts -->
-  ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-  ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-  ![WebSocket](https://img.shields.io/badge/WebSocket-4F4F4F?style=for-the-badge&logo=websockets&logoColor=white)
-  ![Leaflet](https://img.shields.io/badge/Leaflet-03C03C?style=for-the-badge&logo=leaflet&logoColor=white)
-  ![IOT](https://img.shields.io/badge/IoT-FF5722?style=for-the-badge&logo=internet-of-things&logoColor=white)
-  ![APIMAN](https://img.shields.io/badge/APIMAN-00BFFF?style=for-the-badge&logo=api&logoColor=white)
-
-  <!-- Testing and Review -->
-  ![Unit Testing](https://img.shields.io/badge/Unit%20Testing-FFA500?style=for-the-badge&logo=testing&logoColor=white)
-  ![Code Review](https://img.shields.io/badge/Code%20Review-32CD32?style=for-the-badge&logo=code&logoColor=white)
-
-  <!-- Other Skills -->
-  ![Network Engineering](https://img.shields.io/badge/Network%20Engineering-4A90E2?style=for-the-badge&logo=network&logoColor=white)
-  ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-FF5722?style=for-the-badge&logo=tools&logoColor=white)
+<img src="./assets/stack.svg" width="100%" alt="My stack drawn as a system: Web (Leaflet), IoT and WebSocket clients → APIMAN gateway → FastAPI, Django/DRF, Flask and Go services → RabbitMQ, Redis, PostgreSQL, MongoDB. Runs on Docker, OpenShift and Linux." />
 
 </div>
 
+<br />
 
-
-
-
-
-
----
-
-### 🌍 Connect with Me
-
-<div align="center">
-  <a href="https://www.goodreads.com/user/show/63726559-pemidi" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Goodreads-372213?style=for-the-badge&logo=goodreads&logoColor=white" alt="Goodreads"/>
-  <a href="https://www.stackoverflow.com/users/7143097" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/>
-  </a>
-  <a href="https://www.linkedin.com/in/Pemidi" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</div>
-
-
----
-
-### 📝 Latest Blog Posts
+### Latest writing
 
 <!-- BLOG-POST-LIST:START -->
 - [Understanding State Machine in Python](https://pemidi.hashnode.dev/understanding-state-machine-in-python)
 <!-- BLOG-POST-LIST:END -->
 
----
+<br />
 
-### 📊 GitHub Stats
+### Signal
 
 <div align="center">
-  <a href="http://www.github.com/Pemidi">
-    <img src="https://github-readme-stats.vercel.app/api?username=pemidi&rank_icon=percentile&show_icons=true&theme=radical&show=reviews,prs_merged,prs_merged_percentage" alt="Pemidi's GitHub Stats"/>
-  </a>
-  <a href="http://www.github.com/Pemidi">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Pemidi&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Pemidi's GitHub Streak"/>
-  </a>
-</div>
 
----
+<a href="https://github.com/PEMIDI"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=pemidi&card_width=495&show_icons=true&include_all_commits=true&rank_icon=percentile&bg_color=09090B&title_color=FAFAFA&icon_color=22D3EE&text_color=A1A1AA&ring_color=22D3EE&border_color=27272A&border_radius=14" alt="PEMIDI's GitHub stats" /></a>&nbsp;<a href="https://github.com/PEMIDI"><img width="49%" src="https://streak-stats.demolab.com/?user=PEMIDI&background=09090B&border=27272A&stroke=27272A&ring=22D3EE&fire=22D3EE&currStreakNum=FAFAFA&currStreakLabel=22D3EE&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A&border_radius=14" alt="PEMIDI's GitHub streak" /></a>
+
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PEMIDI/pemidi/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PEMIDI/pemidi/output/snake-light.svg" />
+  <img width="100%" alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/PEMIDI/pemidi/output/snake-dark.svg" />
+</picture>
+
+<br /><br />
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by. Built with tea, curiosity and a healthy fear of prod." />
+
+</div>
