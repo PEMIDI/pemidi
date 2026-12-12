@@ -71,41 +71,22 @@
     <text class="sans up" x="64" y="262" font-size="19" fill="#71717A" letter-spacing="-.2" style="animation-delay:.4s">Python &amp; Go · distributed systems · realtime · IoT</text>
     <g class="up" style="animation-delay:.55s">
       <rect x="700" y="186" width="236" height="108" rx="14" fill="#FFFFFF" fill-opacity=".035" stroke="#FFFFFF" stroke-opacity=".1"/>
-      <text class="mono" x="718" y="212" font-size="10.5" letter-spacing="1.4" fill="#71717A">UPTIME · 30D</text>
-      <text class="sans" x="918" y="214" font-size="18" font-weight="600" text-anchor="end" fill="#FAFAFA" letter-spacing="-.4">99.98%</text>
-      <rect class="bar" x="718.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.700s"/>
-      <rect class="bar" x="724.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.725s"/>
-      <rect class="bar" x="731.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.750s"/>
-      <rect class="bar" x="738.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.775s"/>
-      <rect class="bar" x="744.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.800s"/>
-      <rect class="bar" x="751.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.825s"/>
-      <rect class="bar" x="758.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.850s"/>
-      <rect class="bar" x="764.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.875s"/>
-      <rect class="bar" x="771.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.900s"/>
-      <rect class="bar" x="778.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.925s"/>
-      <rect class="bar" x="784.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.950s"/>
-      <rect class="bar" x="791.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.975s"/>
-      <rect class="bar" x="798.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.000s"/>
-      <rect class="bar" x="804.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.025s"/>
-      <rect class="bar" x="811.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.050s"/>
-      <rect class="bar" x="818.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.075s"/>
-      <rect class="bar" x="824.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.100s"/>
-      <rect class="bar" x="831.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.125s"/>
-      <rect class="bar" x="838.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.150s"/>
-      <rect class="bar" x="844.67" y="228" width="4.07" height="28" rx="1.5" fill="#FBBF24" fill-opacity="1" style="animation-delay:1.175s"/>
-      <rect class="bar" x="851.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.200s"/>
-      <rect class="bar" x="858.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.225s"/>
-      <rect class="bar" x="864.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.250s"/>
-      <rect class="bar" x="871.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.275s"/>
-      <rect class="bar" x="878.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.300s"/>
-      <rect class="bar" x="884.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.325s"/>
-      <rect class="bar" x="891.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.350s"/>
-      <rect class="bar" x="898.00" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.375s"/>
-      <rect class="bar" x="904.67" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.400s"/>
-      <rect class="bar" x="911.33" y="228" width="4.07" height="28" rx="1.5" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.425s"/>
+      <text class="mono" x="718" y="212" font-size="10.5" letter-spacing="1.4" fill="#71717A">UPTIME</text>
+      <text class="sans" x="918" y="214" font-size="18" font-weight="600" text-anchor="end" fill="#FAFAFA" letter-spacing="-.4">10 yrs</text>
+<rect class="bar" x="718.00" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.700s"/>
+<rect class="bar" x="736.18" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.760s"/>
+<rect class="bar" x="754.36" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.820s"/>
+<rect class="bar" x="772.55" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.880s"/>
+<rect class="bar" x="790.73" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:0.940s"/>
+<rect class="bar" x="808.91" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.000s"/>
+<rect class="bar" x="827.09" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.060s"/>
+<rect class="bar" x="845.27" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.120s"/>
+<rect class="bar" x="863.45" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.180s"/>
+<rect class="bar" x="881.64" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="0.85" style="animation-delay:1.240s"/>
+      <g class="live"><rect class="bar" x="899.82" y="228" width="14.18" height="28" rx="2" fill="#22D3EE" fill-opacity="1" style="animation-delay:1.300s"/></g>
       <circle class="live" cx="722" cy="274" r="3.5" fill="#34D399"/>
-      <text class="mono" x="732" y="277.5" font-size="10.5" fill="#D4D4D8">all systems normal</text>
-      <text class="mono" x="918" y="277.5" font-size="10.5" text-anchor="end" fill="#71717A">p99 42ms</text>
+      <text class="mono" x="732" y="277.5" font-size="10.5" fill="#D4D4D8">still shipping</text>
+      <text class="mono" x="918" y="277.5" font-size="10.5" text-anchor="end" fill="#71717A">since 2016</text>
     </g>
     <line x1="64" y1="326" x2="936" y2="326" stroke="#FFFFFF" stroke-opacity=".08"/>
     <g class="mono up" font-size="11.5" letter-spacing="2" fill="#71717A" style="animation-delay:.7s">
