@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580" role="img" aria-labelledby="t d">
   <!-- Embeds Geist and Geist Mono, Copyright 2024 The Geist Project Authors (github.com/vercel/geist-font), SIL Open Font License 1.1 (openfontlicense.org). -->
   <title id="t">Signal</title>
-  <desc id="d">2,341 contributions since 2016, 111 merged pull requests, 117 stars. Top languages: Python 97%, HTML 1%.</desc>
+  <desc id="d">2,342 contributions since 2016, 111 merged pull requests, 117 stars. Top languages: Python 97%, HTML 1%.</desc>
   <defs>
     <clipPath id="clip"><rect width="1000" height="580" rx="20"/></clipPath>
     <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
@@ -51,7 +51,7 @@
     <text class="mono" x="952" y="60" font-size="10.5" letter-spacing="1.6" fill="#52525B" text-anchor="end">UPDATED NIGHTLY</text>
     <g class="up" style="animation-delay:0.1s">
       <text class="mono" x="48" y="118" font-size="10.5" letter-spacing="1.8" fill="#71717A">CONTRIBUTIONS</text>
-      <text class="sans" x="48" y="164" font-size="44" font-weight="600" fill="#FAFAFA" letter-spacing="-1.8">2,341</text>
+      <text class="sans" x="48" y="164" font-size="44" font-weight="600" fill="#FAFAFA" letter-spacing="-1.8">2,342</text>
       <text class="sans" x="48" y="186" font-size="13" fill="#52525B">since 2016</text>
     </g>
     <line x1="325" y1="100" x2="325" y2="180" stroke="#FFFFFF" stroke-opacity=".08"/>
@@ -80,23 +80,23 @@
     <g><rect class="bar" x="400.1" y="387.6" width="41.2" height="20.4" rx="5" fill="url(#barDim)" style="animation-delay:0.54s"/></g>
     <text class="mono fade" x="420.7" y="377.6" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.14s">110</text>
     <text class="mono" x="420.7" y="432" font-size="11" text-anchor="middle" fill="#52525B">’20</text>
-    <g><rect class="bar" x="479.4" y="369.4" width="41.2" height="38.6" rx="5" fill="url(#barDim)" style="animation-delay:0.60s"/></g>
-    <text class="mono fade" x="500.0" y="359.4" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.20s">208</text>
+    <g><rect class="bar" x="479.4" y="369.5" width="41.2" height="38.5" rx="5" fill="url(#barDim)" style="animation-delay:0.60s"/></g>
+    <text class="mono fade" x="500.0" y="359.5" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.20s">208</text>
     <text class="mono" x="500.0" y="432" font-size="11" text-anchor="middle" fill="#52525B">’21</text>
-    <g><rect class="bar" x="558.7" y="297.9" width="41.2" height="110.1" rx="5" fill="url(#barDim)" style="animation-delay:0.66s"/></g>
-    <text class="mono fade" x="579.3" y="287.9" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.26s">594</text>
+    <g><rect class="bar" x="558.7" y="298.0" width="41.2" height="110.0" rx="5" fill="url(#barDim)" style="animation-delay:0.66s"/></g>
+    <text class="mono fade" x="579.3" y="288.0" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.26s">594</text>
     <text class="mono" x="579.3" y="432" font-size="11" text-anchor="middle" fill="#52525B">’22</text>
-    <g><rect class="bar" x="637.9" y="378.1" width="41.2" height="29.9" rx="5" fill="url(#barDim)" style="animation-delay:0.72s"/></g>
-    <text class="mono fade" x="658.5" y="368.1" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.32s">161</text>
+    <g><rect class="bar" x="637.9" y="378.2" width="41.2" height="29.8" rx="5" fill="url(#barDim)" style="animation-delay:0.72s"/></g>
+    <text class="mono fade" x="658.5" y="368.2" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.32s">161</text>
     <text class="mono" x="658.5" y="432" font-size="11" text-anchor="middle" fill="#52525B">’23</text>
-    <g><rect class="bar" x="717.2" y="339.2" width="41.2" height="68.8" rx="5" fill="url(#barDim)" style="animation-delay:0.78s"/></g>
-    <text class="mono fade" x="737.8" y="329.2" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.38s">371</text>
+    <g><rect class="bar" x="717.2" y="339.3" width="41.2" height="68.7" rx="5" fill="url(#barDim)" style="animation-delay:0.78s"/></g>
+    <text class="mono fade" x="737.8" y="329.3" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.38s">371</text>
     <text class="mono" x="737.8" y="432" font-size="11" text-anchor="middle" fill="#52525B">’24</text>
     <g><rect class="bar" x="796.5" y="394.1" width="41.2" height="13.9" rx="5" fill="url(#barDim)" style="animation-delay:0.84s"/></g>
     <text class="mono fade" x="817.1" y="384.1" font-size="11" text-anchor="middle" fill="#71717A" style="animation-delay:1.44s">75</text>
     <text class="mono" x="817.1" y="432" font-size="11" text-anchor="middle" fill="#52525B">’25</text>
     <g class="now"><rect class="bar" x="875.8" y="258.0" width="41.2" height="150.0" rx="5" fill="url(#barG)" style="animation-delay:0.90s"/></g>
-    <text class="mono fade" x="896.4" y="248.0" font-size="11" text-anchor="middle" fill="#FAFAFA" style="animation-delay:1.50s">809</text>
+    <text class="mono fade" x="896.4" y="248.0" font-size="11" text-anchor="middle" fill="#FAFAFA" style="animation-delay:1.50s">810</text>
     <text class="mono" x="896.4" y="432" font-size="11" text-anchor="middle" fill="#FAFAFA">’26</text>
     <line x1="64" y1="408.5" x2="936" y2="408.5" stroke="#FFFFFF" stroke-opacity=".08"/>
     <line x1="48" y1="456" x2="952" y2="456" stroke="#FFFFFF" stroke-opacity=".08"/>
