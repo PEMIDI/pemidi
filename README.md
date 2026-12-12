@@ -12,23 +12,9 @@
 
 <img src="./assets/stack.svg" width="100%" alt="My stack drawn as a system: Web (Leaflet), IoT and WebSocket clients → APIMAN gateway → FastAPI, Django/DRF, Flask and Go services → RabbitMQ, Redis, PostgreSQL, MongoDB. Runs on Docker, OpenShift and Linux." />
 
-</div>
-
-<br />
-
-### Signal
-
-<div align="center">
-
-<a href="https://github.com/PEMIDI"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=pemidi&card_width=495&show_icons=true&include_all_commits=true&rank_icon=percentile&bg_color=09090B&title_color=FAFAFA&icon_color=22D3EE&text_color=A1A1AA&ring_color=22D3EE&border_color=27272A&border_radius=14" alt="PEMIDI's GitHub stats" /></a>&nbsp;<a href="https://github.com/PEMIDI"><img width="49%" src="https://streak-stats.demolab.com/?user=PEMIDI&background=09090B&border=27272A&stroke=27272A&ring=22D3EE&fire=22D3EE&currStreakNum=FAFAFA&currStreakLabel=22D3EE&sideNums=FAFAFA&sideLabels=A1A1AA&dates=71717A&border_radius=14" alt="PEMIDI's GitHub streak" /></a>
-
 <br /><br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PEMIDI/pemidi/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PEMIDI/pemidi/output/snake-light.svg" />
-  <img width="100%" alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/PEMIDI/pemidi/output/snake-dark.svg" />
-</picture>
+<img src="./assets/signal.svg" width="100%" alt="Signal: contributions per year since 2016, merged pull requests, stars and top languages of my public repositories. Updated nightly." />
 
 <br /><br />
 
